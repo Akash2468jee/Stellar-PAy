@@ -1,9 +1,7 @@
 import { Horizon, TransactionBuilder, Networks, Operation, Asset } from "@stellar/stellar-sdk";
 import { signTx } from "../wallets/wallet-manager";
 import { mapRawError } from "../utils/errors";
-
-const HORIZON_URL = "https://horizon-testnet.stellar.org";
-const server = new Horizon.Server(HORIZON_URL);
+import { getHorizonServer } from "../config/endpoints";
 
 /**
  * Fetches the XLM balance of a Stellar public key on the Testnet.
@@ -13,6 +11,7 @@ const server = new Horizon.Server(HORIZON_URL);
  * @returns {Promise<{balance: string, isFunded: boolean}>} Object containing balance and funding status
  */
 export const fetchXlmBalance = async (publicKey) => {
+  const server = getHorizonServer();
   try {
     const account = await server.loadAccount(publicKey);
     const nativeAsset = account.balances.find((b) => b.asset_type === "native");
@@ -67,6 +66,7 @@ export const fundAccountWithFriendbot = async (publicKey) => {
 export const sendTransactionFlow = async (walletType, senderPk, receiverPk, amount, onProgress) => {
   onProgress({ status: "preparing", message: "Fetching account sequence and fee details..." });
   
+  const server = getHorizonServer();
   let account;
   let baseFee;
   try {
@@ -122,10 +122,10 @@ export const sendTransactionFlow = async (walletType, senderPk, receiverPk, amou
     const transactionToSubmit = TransactionBuilder.fromXDR(signedXdr, Networks.TESTNET);
     const result = await server.submitTransaction(transactionToSubmit);
     
-    if (result.successful) {
+    if (result.hash) {
       return result.hash;
     } else {
-      throw new Error("Transaction submission was not successful.");
+      throw new Error("Transaction submission did not return a transaction hash.");
     }
   } catch (error) {
     console.error("Submission error details:", error);

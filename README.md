@@ -1,8 +1,8 @@
-# Stellar Tip 🚀
+# Stellar Pay 🚀
 
 A Level 2 Stellar & Soroban dApp built on the Stellar Testnet using React, Vite, Tailwind CSS, and Soroban Smart Contracts.
 
-Stellar Tip allows users to connect Stellar wallets, view balances, send XLM payments, interact with a deployed Soroban smart contract, and track contract activity in real time through a modern, responsive interface.
+Stellar Pay allows users to connect Stellar wallets, view balances, send XLM payments, interact with a deployed Soroban smart contract, and track contract activity in real time through a modern, responsive interface.
 
 ---
 
@@ -85,10 +85,10 @@ Handles multiple error types:
 | Item | Value |
 |------|-------|
 | Network | Stellar Testnet |
-| Contract ID | `CBM7ZHCJTHVPRWDUMRHVQ77SJJFHJDT6FS75CLVVGBPCAE5ZLOF3IUYZ` |
+| Contract ID | `CCGD5QTFH4G76SXXLUAHMWGFAMOOILFXK552YJ3PDFRWVDD5G5DRKYOM` |
 | Smart Contract | Soroban Tip Jar |
 | Status | Deployed Successfully |
-| Deployment Transaction Hash | `8da4bf77109edd50689fabdb5818e655262679ebf87a75fe82227641922bc590` |
+| Deployment Transaction Hash | `3ecb79fabd6ce1747ff2008e70bea1c05b4d1647a427bcc4b54b45e99571fc93` |
 
 ---
 
@@ -225,7 +225,7 @@ stellar contract deploy \
 ### Contract ID
 
 ```text
-CBM7ZHCJTHVPRWDUMRHVQ77SJJFHJDT6FS75CLVVGBPCAE5ZLOF3IUYZ
+CCGD5QTFH4G76SXXLUAHMWGFAMOOILFXK552YJ3PDFRWVDD5G5DRKYOM
 ```
 
 ---

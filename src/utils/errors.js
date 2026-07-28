@@ -1,5 +1,4 @@
 /**
- /**
  * Error representing when the selected browser extension/wallet is not detected.
  */
 export class WalletNotInstalledError extends Error {
@@ -7,6 +6,16 @@ export class WalletNotInstalledError extends Error {
     super(message || `${walletType} wallet is not installed. Please install the extension or ensure the app is configured.`);
     this.name = "WalletNotInstalledError";
     this.walletType = walletType;
+  }
+}
+
+/**
+ * Error representing when the account is not yet funded/created on the network.
+ */
+export class AccountNotFundedError extends Error {
+  constructor(message = "Your Stellar account is not funded on the Testnet yet. Please click the 'Fund with Friendbot' button in your Balance Card first.") {
+    super(message);
+    this.name = "AccountNotFundedError";
   }
 }
 
@@ -71,6 +80,17 @@ export const mapRawError = (error, context = "") => {
   
   const errMsg = error.message || String(error);
   const errMsgLower = errMsg.toLowerCase();
+
+  // 0. Account Not Funded Detect
+  if (
+    error.status === 404 ||
+    (error.response && error.response.status === 404) ||
+    (errMsgLower.includes("funded") && !errMsgLower.includes("underfunded")) ||
+    errMsgLower.includes("not_found") ||
+    (errMsgLower.includes("not found") && !errMsgLower.includes("extension"))
+  ) {
+    return new AccountNotFundedError();
+  }
 
   // 1. Wallet Not Installed Detect
   if (

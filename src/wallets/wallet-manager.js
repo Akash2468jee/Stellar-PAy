@@ -92,7 +92,7 @@ export const signTx = async (type, txXdr, networkPassphrase) => {
     }
   } else if (type === WALLET_TYPES.ALBEDO) {
     try {
-      const network = networkPassphrase.includes("Testnet") ? "testnet" : "public";
+      const network = networkPassphrase.toLowerCase().includes("test") ? "testnet" : "public";
       const result = await albedo.tx({
         xdr: txXdr,
         network,
