@@ -1,8 +1,8 @@
-# Stellar Pay 🚀
+# stellar pay 🚀
 
 A Level 2 Stellar & Soroban dApp built on the Stellar Testnet using React, Vite, Tailwind CSS, and Soroban Smart Contracts.
 
-Stellar Pay allows users to connect Stellar wallets, view balances, send XLM payments, interact with a deployed Soroban smart contract, and track contract activity in real time through a modern, responsive interface.
+stellar pay allows users to connect Stellar wallets, view balances, send XLM payments, interact with a deployed Soroban smart contract, and track contract activity in real time through a modern, responsive interface.
 
 ---
 
@@ -85,10 +85,10 @@ Handles multiple error types:
 | Item | Value |
 |------|-------|
 | Network | Stellar Testnet |
-| Contract ID | `CCGD5QTFH4G76SXXLUAHMWGFAMOOILFXK552YJ3PDFRWVDD5G5DRKYOM` |
+| Contract ID | `CCWZHMUIBU2XTVRUCSE73ACNGVXYCQJBETRJNJRGYDBUH6YELVSC5GT4` |
 | Smart Contract | Soroban Tip Jar |
 | Status | Deployed Successfully |
-| Deployment Transaction Hash | `3ecb79fabd6ce1747ff2008e70bea1c05b4d1647a427bcc4b54b45e99571fc93` |
+| Deployment Transaction Hash | `85fec3b78151302531a9afd22e945677402a7b4b608734a5f35ef886435eea14` |
 
 ---
 
@@ -144,14 +144,6 @@ package.json
 
 ## 🚀 Installation & Setup
 
-### Clone Repository
-
-```bash
-git clone https://github.com/Akash2468jee/Stellar.git
-cd Stellar
-```
-
-> **Note:** Replace `Stellar` with your actual repository name if it's different.
 
 ### Install Dependencies
 
@@ -225,7 +217,7 @@ stellar contract deploy \
 ### Contract ID
 
 ```text
-CCGD5QTFH4G76SXXLUAHMWGFAMOOILFXK552YJ3PDFRWVDD5G5DRKYOM
+CCWZHMUIBU2XTVRUCSE73ACNGVXYCQJBETRJNJRGYDBUH6YELVSC5GT4
 ```
 
 ---
@@ -247,7 +239,7 @@ Workflow file:
 
 ---
 
-## ✅ Level 2 Requirements Completed
+## ✅ Requirements Completed
 
 - Wallet Connect Functionality
 - Wallet Disconnect Functionality
@@ -269,6 +261,14 @@ Workflow file:
 - Demo Video
 
 ---
+## 📝 Feedback 
+
+We'd love to hear your thoughts! Your feedback helps us improve the project and build a better experience.
+
+👉 **Feedbacksheet
+https://docs.google.com/spreadsheets/d/1keevBdqsgaL9YdjkQXLifaWl-IZr2UDQRCPlN0CTVPo/edit?usp=sharing
+
+Thank you for taking the time to share your feedback! ❤️
 
 ## 📈 Git Commit History
 
@@ -276,12 +276,16 @@ Workflow file:
 - feat: implement Soroban tip jar contract and frontend contract interactions
 - feat: add real-time event subscriptions and transaction status tracking
 - refactor: improve error handling, UI polish, and production readiness
-- feat: complete Stellar Level 2 with deployed Soroban Tip Jar
+- feat: complete AstroTip Level 2 project
 
 ---
 
 ## 🔗 Useful Links
 
+### Contract ID: CCWZHMUIBU2XTVRUCSE73ACNGVXYCQJBETRJNJRGYDBUH6YELVSC5GT4
+Contract Explorer: https://lab.stellar.org/smart-contracts/contract-explorer?$=network$id=testnet&label=Testnet&horizonUrl=https:////horizon-testnet.stellar.org&rpcUrl=https:////soroban-testnet.stellar.org&passphrase=Test%20SDF%20Network%20/;%20September%202015;&smartContracts$explorer$contractId=CCWZHMUIBU2XTVRUCSE73ACNGVXYCQJBETRJNJRGYDBUH6YELVSC5GT4;;
+
+generated hash :-c148a04009023640289f7c076f372699996f8be2847f438df0929ecd4678e807
 ### Stellar Documentation
 
 https://developers.stellar.org/
